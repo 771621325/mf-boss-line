@@ -10,8 +10,8 @@ import os
 
 LINE = (
     "Per my last email — the one you forwarded back to me at 2 a.m. "
-    "asking if I'd seen it — yes, I wrote it, like the deck you "
-    "presented as yours on Monday."
+    "asking if I'd seen it — yes, I wrote it, same as the deck you "
+    "presented as yours at Monday's all-hands."
 )
 
 
